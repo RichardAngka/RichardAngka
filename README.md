@@ -1,7 +1,7 @@
 ### Hi there 👋
 
-- 📫 How to reach me: richardangka@icloud.com
-- ⚡ Fun fact: Fast Learner
+- 📫 How to reach me: angkawinata25@gmail.com
+- ⚡ Role: Frontend
 
 <p> <img src="https://github-readme-stats.vercel.app/api?username=richardangka&show_icons=true&theme=nord" alt="richardangka" />
 
