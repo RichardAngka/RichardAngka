@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 - 📫 How to reach me: angkawinata25@gmail.com
-- ⚡ Role: Frontend
+- ⚡ Role: Frontend Development
 
 <p> <img src="https://github-readme-stats.vercel.app/api?username=richardangka&show_icons=true&theme=nord" alt="richardangka" />
 
